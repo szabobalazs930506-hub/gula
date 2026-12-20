@@ -1,0 +1,1 @@
+Feladat 0302 – Négyzet alapú gúla térfogata
